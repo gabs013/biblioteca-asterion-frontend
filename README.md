@@ -4,6 +4,10 @@ Proyecto final desarrollado durante el bootcamp de Desarrollo Web de TripleTen.
 
 Aplicación web que permite buscar libros y consultar información proporcionada por Open Library.
 
+## Captura de pantalla
+
+![Página de inicio de La Biblioteca de Asterión](./src/images/biblioteca-asterion-captura.png)
+
 ## Funcionalidades
 
 - Navegación entre la página de inicio y la página de búsqueda.
